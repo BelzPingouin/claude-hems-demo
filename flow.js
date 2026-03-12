@@ -1248,8 +1248,10 @@
         shootOneParticle(svgEl, 'step2-derms-fac', 2000, 0, COLOR_YELLOW, {
           size: 8,
           onEnd: function () {
-            coinCount++;
-            addCoin(svgEl, fac.x + (coinCount - 1) * 22 - 22, fac.y + NODE_H / 2 + 25, 10, COLOR_YELLOW, '¥');
+            if (coinCount < 3) {
+              coinCount++;
+              addCoin(svgEl, fac.x + (coinCount - 1) * 22 - 22, fac.y + NODE_H / 2 + 25, 10, COLOR_YELLOW, '¥');
+            }
           },
         });
         phaseTimers.push(setTimeout(sendPayment, 3000));
