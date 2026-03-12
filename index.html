@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>カーボンクレジット創出デモ - HEMS</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- ヘッダー：タイトル -->
+  <header id="header">
+    <h1>カーボンクレジット創出フロー</h1>
+    <p class="subtitle">HEMS連携によるJ-クレジット創出スキーム</p>
+  </header>
+
+  <!-- Step切り替えタブ -->
+  <div id="step-bar">
+    <button class="step-btn active" data-step="0">
+      <span class="step-label">1st Step</span>
+      <span class="step-sublabel">ハウスメーカー経由</span>
+    </button>
+    <button class="step-btn" data-step="1">
+      <span class="step-label">2nd Step</span>
+      <span class="step-sublabel">銀行・自治体経由</span>
+    </button>
+    <button class="step-btn" data-step="2">
+      <span class="step-label">3rd Step</span>
+      <span class="step-sublabel">DERMS市場参画</span>
+    </button>
+  </div>
+
+  <!-- メインコンテンツ -->
+  <div id="main-container">
+    <!-- フロー図エリア（左70%） -->
+    <div id="flow-area">
+      <svg id="flow-svg" viewBox="0 0 800 600"></svg>
+    </div>
+
+    <!-- サイドパネル（右30%） -->
+    <div id="side-panel">
+      <div class="panel-content">
+        <div id="phase-icon" class="phase-icon"></div>
+        <h2 id="phase-title">フェーズを選択</h2>
+        <div id="phase-description" class="phase-desc"></div>
+        <div id="data-items" class="data-items"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- フェーズ切り替えバー（下部） -->
+  <div id="phase-bar">
+    <button class="phase-btn active" data-phase="0">
+      <span class="phase-num">01</span>
+      <span class="phase-label">契約時</span>
+    </button>
+    <div class="phase-connector"></div>
+    <button class="phase-btn" data-phase="1">
+      <span class="phase-num">02</span>
+      <span class="phase-label">年間運用</span>
+    </button>
+    <div class="phase-connector"></div>
+    <button class="phase-btn" data-phase="2">
+      <span class="phase-num">03</span>
+      <span class="phase-label">クレジット創出</span>
+    </button>
+  </div>
+
+  <script src="flow.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
